@@ -74,9 +74,9 @@ const projectStudies = [
     description:
       "A timber home shaped around long views, calm thresholds and a closer relationship with the water.",
     video:
-      "https://videos.pexels.com/video-files/6008088/6008088-uhd_4096_2160_24fps.mp4",
+      "/reels/6008088-6008088-uhd_4096_2160_24fps.mp4",
     poster:
-      "https://images.pexels.com/videos/6008088/pexels-photo-6008088.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "/reels/poster-6008088.jpg",
     credit: "Anastasia Shuraeva",
     creditUrl: "https://www.pexels.com/video/a-wooden-house-overseeing-the-lake-6008088/",
   },
@@ -88,9 +88,9 @@ const projectStudies = [
     description:
       "A measured composition of stone, shade and glass that brings the landscape into everyday life.",
     video:
-      "https://videos.pexels.com/video-files/38675652/16428547_3840_2160_30fps.mp4",
+      "/reels/38675652-16428547_3840_2160_30fps.mp4",
     poster:
-      "https://images.pexels.com/videos/38675652/architecture-blue-sky-contemporary-architecture-elegant-home-38675652.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "/reels/poster-38675652.jpg",
     credit: "Alef Morais",
     creditUrl: "https://www.pexels.com/video/modern-luxury-villa-with-spacious-front-yard-38675652/",
   },
@@ -102,11 +102,11 @@ const projectStudies = [
     description:
       "An exploration of structure as architecture: honest materials, clear spans and purposeful assembly.",
     video:
-      "https://videos.pexels.com/video-files/14134195/14134195-hd_1920_1080_25fps.mp4",
+      "/reels/14134195-14134195-hd_1920_1080_25fps.mp4",
     poster:
-      "https://images.pexels.com/videos/14134195/pexels-photo-14134195.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "/reels/poster-14134195.jpg",
     mobileVideo:
-      "https://videos.pexels.com/video-files/14134195/14134195-sd_960_540_25fps.mp4",
+      "/reels/14134195-14134195-sd_960_540_25fps.mp4",
     credit: "utopia 36",
     creditUrl: "https://www.pexels.com/video/building-crane-14134195/",
   },
@@ -522,8 +522,8 @@ function App() {
         <section className="hero" id="home" aria-labelledby="hero-title">
           <CinematicVideo
             className="hero-film"
-            src="https://videos.pexels.com/video-files/39105103/16638089_3840_2160_30fps.mp4"
-            poster="https://images.pexels.com/videos/39105103/aerial-view-architecture-cinematic-lighting-interior-design-39105103.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1920"
+            src="/reels/39105103-16638089_3840_2160_30fps.mp4"
+            poster="/reels/poster-39105103.jpg"
             eager
             active
           />
@@ -557,9 +557,9 @@ function App() {
         <section className="intro-scene" id="about" aria-labelledby="intro-title">
           <CinematicVideo
             className="intro-scene__film"
-            src="https://videos.pexels.com/video-files/14134271/14134271-hd_1920_1080_25fps.mp4"
-            mobileSrc="https://videos.pexels.com/video-files/14134271/14134271-sd_960_540_25fps.mp4"
-            poster="https://images.pexels.com/videos/14134271/pexels-photo-14134271.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1920"
+            src="/reels/14134271-14134271-hd_1920_1080_25fps.mp4"
+            mobileSrc="/reels/14134271-14134271-sd_960_540_25fps.mp4"
+            poster="/reels/poster-14134271.jpg"
             active
           />
           <div className="intro-scene__shade" aria-hidden="true" />
@@ -675,9 +675,9 @@ function App() {
         <section className="assurance-scene" aria-labelledby="assurance-title">
           <CinematicVideo
             className="assurance-scene__film"
-            src="https://videos.pexels.com/video-files/14143535/14143535-hd_1920_1080_25fps.mp4"
-            mobileSrc="https://videos.pexels.com/video-files/14143535/14143535-sd_960_540_25fps.mp4"
-            poster="https://images.pexels.com/videos/14143535/pexels-photo-14143535.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1920"
+            src="/reels/14143535-14143535-hd_1920_1080_25fps.mp4"
+            mobileSrc="/reels/14143535-14143535-sd_960_540_25fps.mp4"
+            poster="/reels/poster-14143535.jpg"
             active
           />
           <div className="assurance-scene__shade" aria-hidden="true" />
@@ -724,8 +724,8 @@ function App() {
           <div className="interior-section__visual" data-depth>
             <CinematicVideo
               className="interior-section__film"
-              src="https://videos.pexels.com/video-files/38413576/16311811_2160_3840_30fps.mp4"
-              poster="https://images.pexels.com/videos/38413576/architectural-detail-luxury-home-minimalist-design-modern-interior-38413576.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630"
+              src="/reels/38413576-16311811_2160_3840_30fps.mp4"
+              poster="/reels/poster-38413576.jpg"
               active
             />
             <span className="interior-section__caption">MATERIAL / LIGHT / PROPORTION</span>
@@ -735,9 +735,9 @@ function App() {
         <section className="contact-scene" id="contact" aria-labelledby="contact-title">
           <CinematicVideo
             className="contact-scene__film"
-            src="https://videos.pexels.com/video-files/14134288/14134288-hd_1920_1080_25fps.mp4"
-            mobileSrc="https://videos.pexels.com/video-files/14134288/14134288-sd_960_540_25fps.mp4"
-            poster="https://images.pexels.com/videos/14134288/pexels-photo-14134288.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1920"
+            src="/reels/14134288-14134288-hd_1920_1080_25fps.mp4"
+            mobileSrc="/reels/14134288-14134288-sd_960_540_25fps.mp4"
+            poster="/reels/poster-14134288.jpg"
             active
           />
           <div className="contact-scene__shade" aria-hidden="true" />

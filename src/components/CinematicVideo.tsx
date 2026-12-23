@@ -46,18 +46,26 @@ export default function CinematicVideo({
       return;
     }
 
-    const observer = new IntersectionObserver(
+    const loadObserver = new IntersectionObserver(
       ([entry]) => {
-        setIsVisible(entry.isIntersecting);
         if (entry.isIntersecting) {
           setHasEnteredViewport(true);
         }
       },
-      { rootMargin: "140px 0px", threshold: 0.01 },
+      { rootMargin: "160px 0px", threshold: 0.01 },
     );
 
-    observer.observe(element);
-    return () => observer.disconnect();
+    const playObserver = new IntersectionObserver(
+      ([entry]) => setIsVisible(entry.isIntersecting),
+      { threshold: 0.01 },
+    );
+
+    loadObserver.observe(element);
+    playObserver.observe(element);
+    return () => {
+      loadObserver.disconnect();
+      playObserver.disconnect();
+    };
   }, []);
 
   useEffect(() => {
@@ -120,7 +128,7 @@ export default function CinematicVideo({
         onLoadedData={() => setReady(true)}
         onError={() => setFailed(true)}
       />
-      {failed && <img className="cinematic-video__fallback" src={poster} alt="" />}
+      {failed && <img className="cinematic-video__fallback" src={poster} alt="" decoding="async" />}
     </div>
   );
 }
