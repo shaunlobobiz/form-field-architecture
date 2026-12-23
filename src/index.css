@@ -1888,7 +1888,7 @@ textarea:focus-visible {
   .intro-title {
     margin-top: 46px;
     margin-left: -0.07em;
-    font-size: clamp(59px, 15.5vw, 92px);
+    font-size: clamp(49px, 15.5vw, 92px);
     letter-spacing: -0.095em;
     line-height: 0.87;
   }
@@ -2426,6 +2426,298 @@ textarea:focus-visible {
 
   .contact-title {
     font-size: 12vw;
+  }
+}
+
+/* ---------- Mobile legibility & tap targets ---------- */
+@media (max-width: 760px) {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .site-header .wordmark {
+    min-height: 44px;
+  }
+
+  .wordmark__text {
+    font-size: 11px;
+  }
+
+  .wordmark__text small {
+    font-size: 9px;
+    letter-spacing: 0.08em;
+  }
+
+  .menu-toggle {
+    min-height: 44px;
+    padding: 10px 0;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+  }
+
+  .menu-overlay__intro {
+    margin-bottom: 14px;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+
+  .menu-nav__link {
+    min-height: 52px;
+    padding: 13px 0 11px;
+  }
+
+  .menu-nav__number {
+    padding-top: 11px;
+    font-size: 10px;
+  }
+
+  .menu-overlay__aside {
+    gap: 4px 20px;
+    margin-top: 26px;
+  }
+
+  .menu-overlay__aside p {
+    margin-bottom: 4px;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .menu-overlay__aside .text-link {
+    font-size: 11px;
+    min-height: 44px;
+  }
+
+  .menu-overlay__aside > a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    font-size: 11px;
+    letter-spacing: 0.03em;
+  }
+
+  .text-link {
+    min-height: 44px;
+    gap: 9px;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+
+  .button {
+    font-size: 11px;
+    letter-spacing: 0.07em;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .hero-actions .button {
+    padding: 0 13px;
+    font-size: 10.5px;
+  }
+
+  .hero-actions .text-link {
+    font-size: 11px;
+  }
+
+  .eyebrow,
+  .section-label,
+  .project-scene__eyebrow,
+  .project-scene__details > span,
+  .project-scene__topline,
+  .project-disclaimer,
+  .project-controls__count,
+  .service-item__number,
+  .process-step__number,
+  .process-note,
+  .interior-overline,
+  .interior-section__caption,
+  .scene-credit,
+  .hero-credit,
+  .site-footer__bottom,
+  .contact-dialog__topline,
+  .contact-dialog__note {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+
+  .hero-scroll {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-copy__bottom > p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .hero-copy__eyebrow {
+    margin-bottom: 20px;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+
+  .intro-scene__bottom p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .intro-scene__bottom .text-link {
+    font-size: 11px;
+  }
+
+  .work-heading__note,
+  .services-intro > p,
+  .process-header > p,
+  .assurance-bottom > p,
+  .interior-description,
+  .contact-scene__intro {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .project-scene__description {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .project-scene__details p {
+    font-size: 14px;
+  }
+
+  .project-scene__link {
+    min-height: 44px;
+    padding: 10px 0;
+    font-size: 11px;
+  }
+
+  .project-tab {
+    min-height: 50px;
+    justify-content: flex-end;
+    padding-top: 12px;
+  }
+
+  .project-tab span:first-child {
+    font-size: 10px;
+  }
+
+  .project-tab span:last-child {
+    font-size: 14px;
+  }
+
+  .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .service-item__trigger {
+    min-height: 58px;
+  }
+
+  .service-item__title {
+    font-size: 19px;
+  }
+
+  .service-item:last-child .service-item__title {
+    font-size: 17px;
+  }
+
+  .service-item__description p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .services-orbit {
+    font-size: 10px;
+  }
+
+  .process-step h3 {
+    font-size: 17px;
+  }
+
+  .process-step p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .assurance-principles {
+    font-size: 13px;
+  }
+
+  .interior-section__copy .text-link {
+    font-size: 11px;
+  }
+
+  .contact-scene__actions .text-link {
+    font-size: 11px;
+  }
+
+  .footer-top-link {
+    min-height: 44px;
+    font-size: 11px;
+  }
+
+  .site-footer__top p {
+    font-size: 13px;
+  }
+
+  .site-footer__bottom {
+    font-size: 11px;
+    line-height: 1.65;
+  }
+
+  .site-footer__bottom a {
+    display: inline-block;
+    padding: 10px 0;
+  }
+
+  .hero-scroll {
+    bottom: max(14px, env(safe-area-inset-bottom));
+    padding: 15px 0;
+  }
+
+  .contact-dialog__close {
+    width: 44px;
+    height: 44px;
+  }
+
+  .contact-dialog__body > .eyebrow {
+    font-size: 10px;
+  }
+
+  .contact-dialog__intro {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .contact-form label {
+    padding: 14px 0 10px;
+    font-size: 11px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    min-height: 32px;
+    font-size: 16px;
+  }
+
+  .contact-form__status {
+    font-size: 12px;
+  }
+
+  .contact-dialog__direct {
+    gap: 4px 24px;
+  }
+
+  .contact-dialog__direct a {
+    min-height: 44px;
+    font-size: 12px;
+  }
+
+  .contact-dialog__note {
+    font-size: 10px;
+    line-height: 1.65;
   }
 }
 
